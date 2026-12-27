@@ -48,5 +48,12 @@ class AircraftModel(models.Model):
     def __str__(self):
         return self.name
 
+class Airline(models.Model):
+    name=models.CharField(max_length=100, unique=True)
+    country=models.CharField(max_length=100)
+    ownership=models.TextField(blank=True)
+    year_founded=models.PositiveIntegerField()
 
+    def __str__(self):
+        return self.name
 
