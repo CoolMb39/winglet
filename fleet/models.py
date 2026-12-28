@@ -57,3 +57,18 @@ class Airline(models.Model):
     def __str__(self):
         return self.name
 
+class Aircraft(models.Model):
+    tail_code=models.CharField(max_length=10, unique=True)
+    airline=models.ForeignKey(Airline, on_delete=models.CASCADE)
+    model=models.ForeignKey(AircraftModel, on_delete=models.CASCADE)
+    year_delivered=models.PositiveIntegerField(null=True, blank=True)
+    first_flight=models.DateField(null=True, blank=True)
+    additional_info=models.TextField(blank=True)
+
+    class Meta:
+        verbose_name_plural = 'aicraft'
+
+    def __str__(self):
+        return self.tail_code
+
+
