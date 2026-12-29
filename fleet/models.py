@@ -66,7 +66,7 @@ class Aircraft(models.Model):
     additional_info=models.TextField(blank=True)
 
     class Meta:
-        verbose_name_plural = 'aicraft'
+        verbose_name_plural = 'aircraft'
 
     def __str__(self):
         return self.tail_code
