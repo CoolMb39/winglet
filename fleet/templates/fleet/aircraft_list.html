@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aircraft | Winglet</title>
+</head>
+<body>
+    <h1>Planes</h1>
+    <table>
+        <tr>
+            <th>Tail Code</th>
+            <th>Airline</th>
+            <th>Model</th>
+        </tr>
+        {% for plane in planes %}
+        <tr>
+            <td>{{plane.tail_code}}</td>
+            <td>{{plane.airline}}</td>
+            <td>{{plane.model}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+</body>
+</html>

@@ -18,8 +18,10 @@ from django.contrib import admin
 from django.urls import path
 
 from fleet.views import aircraft_list
+from fleet.views import cargo_list
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('aircraft/', aircraft_list),
+    path('cargo/', cargo_list),
 ]
